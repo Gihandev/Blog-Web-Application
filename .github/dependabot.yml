@@ -1,0 +1,89 @@
+version: 2
+updates:
+  # ==============
+  # FRONTEND (client)
+  # ==============
+  - package-ecosystem: "npm"
+    directory: "/client"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "08:00"
+      timezone: "Asia/Colombo"
+    open-pull-requests-limit: 10
+    reviewers:
+      - "Gihandev"
+    assignees:
+      - "Gihandev"
+    groups:
+      # Spline & animation libs — high visual impact
+      client-3d-animation:
+        patterns:
+          - "@splinetool/*"
+          - "aos"
+      # UI & routing
+      client-core:
+        patterns:
+          - "react"
+          - "react-dom"
+          - "react-router-dom"
+          - "daisyui"
+      # API & utilities
+      client-utils:
+        patterns:
+          - "axios"
+          - "react-hot-toast"
+          - "react-icons"
+          - "react-simple-typewriter"
+
+  # ==============
+  # BACKEND (server)
+  # ==============
+  - package-ecosystem: "npm"
+    directory: "/server"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "08:00"
+      timezone: "Asia/Colombo"
+    open-pull-requests-limit: 10
+    reviewers:
+      - "Gihandev"
+    assignees:
+      - "Gihandev"
+    groups:
+      # Security-critical: auth, encryption
+      server-security:
+        patterns:
+          - "bcrypt"
+          - "jsonwebtoken"
+          - "crypto-js"
+          - "express-validator"
+      # Database drivers
+      server-database:
+        patterns:
+          - "mongoose"
+          - "mssql"
+      # Core server & middleware
+      server-core:
+        patterns:
+          - "express"
+          - "cors"
+          - "body-parser"
+          - "cookie-parser"
+          - "multer"
+      # Utilities
+      server-utils:
+        patterns:
+          - "nodemailer"
+          - "dotenv"
+
+  # ==============
+  # GITHUB ACTIONS (root workflows)
+  # ==============
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "08:00"
