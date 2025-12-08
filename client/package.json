@@ -10,8 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@splinetool/react-spline": "^2.2.6",
-    "@splinetool/runtime": "^0.9.523",
+    "@splinetool/react-spline": "^4.1.0",
+    "@splinetool/runtime": "^1.12.5",
     "aos": "^2.3.4",
     "axios": "^1.6.2",
     "react": "^18.2.0",
